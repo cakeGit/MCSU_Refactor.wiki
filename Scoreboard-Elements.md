@@ -1,3 +1,5 @@
+all scoreboard types
+
 **Team_Totals**<br>
 > Used for default MCSU Sidebar<br>
 Lists all teams and their global points**<br>
